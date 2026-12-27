@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-143117-4AD3-TetrahedronAxesExactSignedSumCounts",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "e1fbca20cb7f7a6e670e158f6c1e55ea70ac669081c0bce3ffbab9c811e8d2d1",
+      "source": {
+        "revision": "d15e37159ecf9979a4290fe7d0383bee44987823",
+        "path": "README.md",
+        "sha256": "1592d05c36c625c775f4d715d62186d8f172a54e5e012d7eede10f3603d907b9",
+        "authors": [
+          "Ion Nechita",
+          "Monique Laurent"
+        ],
+        "locator": "Section 5, Proposition 5.4, equation 5.11 and signed-sum counts, page 18",
+        "prior_credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one."
+      },
+      "reading": {
+        "en": {
+          "statement": "The six displayed vectors have length $1/\\sqrt{10}$ and unit directions with frame operator $2I_3$. The squared signed-sum norms are $1/5$, $3/5$, and $1$ for respectively $24$, $16$, and $24$ sign vectors, and the tuple has $M=1$ and $L=6/\\sqrt{10}$.",
+          "title": "Exact signed-sum norms for the tetrahedron edge axes",
+          "value": "This is the explicit equality witness for the upper bound, including the entire distribution of its squared signed-sum norms."
+        },
+        "zh": {
+          "statement": "所列六个向量的长度均为 $1/\\sqrt{10}$，单位方向的框架算子为 $2I_3$。平方带符号和取 $1/5$、$3/5$、$1$ 的符号向量个数分别为 $24$、$16$、$24$，且 $M=1$、$L=6/\\sqrt{10}$。",
+          "title": "正四面体边方向的带符号和精确计数",
+          "value": "对全部符号模式做精确计数，并验证正四面体边方向达到上界。"
+        }
+      }
+    }
+  }
 }
