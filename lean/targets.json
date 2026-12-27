@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "e1fbca20cb7f7a6e670e158f6c1e55ea70ac669081c0bce3ffbab9c811e8d2d1",
-      "source": {
-        "revision": "d15e37159ecf9979a4290fe7d0383bee44987823",
-        "path": "README.md",
-        "sha256": "1592d05c36c625c775f4d715d62186d8f172a54e5e012d7eede10f3603d907b9",
-        "authors": [
-          "Ion Nechita",
-          "Monique Laurent"
-        ],
-        "locator": "Section 5, Proposition 5.4, equation 5.11 and signed-sum counts, page 18",
-        "prior_credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one."
-      },
       "reading": {
         "en": {
           "statement": "The six displayed vectors have length $1/\\sqrt{10}$ and unit directions with frame operator $2I_3$. The squared signed-sum norms are $1/5$, $3/5$, and $1$ for respectively $24$, $16$, and $24$ sign vectors, and the tuple has $M=1$ and $L=6/\\sqrt{10}$.",
@@ -36,7 +23,44 @@
           "title": "正四面体边方向的带符号和精确计数",
           "value": "对全部符号模式做精确计数，并验证正四面体边方向达到上界。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "All sixty-four sign patterns are counted, including opposite signs separately.",
+        "correspondence": {
+          "conclusion": "The six displayed vectors have length $1/\\sqrt{10}$ and unit directions with frame operator $2I_3$. The squared signed-sum norms are $1/5$, $3/5$, and $1$ for respectively $24$, $16$, and $24$ sign vectors, and the tuple has $M=1$ and $L=6/\\sqrt{10}$.",
+          "correspondence": "This is the explicit equality witness for the upper bound, including the entire distribution of its squared signed-sum norms.",
+          "definitions": "Take the six vectors $x_i$ from equation (5.11). These are $(1,\\pm1,0)$, $(1,0,\\pm1)$ and $(0,1,\\pm1)$ divided by $\\sqrt{20}$.",
+          "hypotheses": "Take the six vectors $x_i$ from equation (5.11). These are $(1,\\pm1,0)$, $(1,0,\\pm1)$ and $(0,1,\\pm1)$ divided by $\\sqrt{20}$.",
+          "reviewer": "site-review-KI65zXix0jhIXFfxlnCJ31gz5UD_XEbNbO01v_gwKmo",
+          "scope": "Section 5, Proposition 5.4, equation 5.11 and signed-sum counts, page 18",
+          "source_statement": "The six displayed vectors have length $1/\\sqrt{10}$ and unit directions with frame operator $2I_3$. The squared signed-sum norms are $1/5$, $3/5$, and $1$ for respectively $24$, $16$, and $24$ sign vectors, and the tuple has $M=1$ and $L=6/\\sqrt{10}$."
+        },
+        "dependencies": "Direct substitution in the six vectors and counting signs.",
+        "domains": "Take the six vectors $x_i$ from equation (5.11). These are $(1,\\pm1,0)$, $(1,0,\\pm1)$ and $(0,1,\\pm1)$ divided by $\\sqrt{20}$.",
+        "evidence": {
+          "audit_sha256": "8e3f6f91f21230cc35097dff1719e655b33d2776bcc2836f317940eb35e848dd",
+          "owner_pull_request": 1,
+          "proposal_sha256": "3877e5bf11de1e1fddf1cc70b74ee20f819282f356698f050a0a169d09127303"
+        },
+        "nonvacuity": "All sixty-four sign patterns are counted, including opposite signs separately.",
+        "preparer": "site-publication-d15e37159ecf9979a4290fe7d0383bee44987823",
+        "reviewer": "site-review-KI65zXix0jhIXFfxlnCJ31gz5UD_XEbNbO01v_gwKmo",
+        "source_sha256": "1592d05c36c625c775f4d715d62186d8f172a54e5e012d7eede10f3603d907b9",
+        "target_digest": "e1fbca20cb7f7a6e670e158f6c1e55ea70ac669081c0bce3ffbab9c811e8d2d1"
+      },
+      "source": {
+        "authors": [
+          "Ion Nechita",
+          "Monique Laurent"
+        ],
+        "locator": "Section 5, Proposition 5.4, equation 5.11 and signed-sum counts, page 18",
+        "path": "README.md",
+        "prior_credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one.",
+        "revision": "d15e37159ecf9979a4290fe7d0383bee44987823",
+        "sha256": "1592d05c36c625c775f4d715d62186d8f172a54e5e012d7eede10f3603d907b9"
+      },
+      "state": "ready",
+      "target_digest": "e1fbca20cb7f7a6e670e158f6c1e55ea70ac669081c0bce3ffbab9c811e8d2d1"
     }
   }
 }
