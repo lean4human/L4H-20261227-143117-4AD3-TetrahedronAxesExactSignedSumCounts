@@ -1,0 +1,82 @@
+{
+  "clauses": [
+    {
+      "excerpt": "the 64 squared signed-sum norms",
+      "id": "claim-1",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  (∀ i, vlen (tetraAxes i) = 1 / Real.sqrt 10) ∧\n  (let u := fun i : Fin 6 => Real.sqrt 10 • tetraAxes i\n   frame u (fun _ => 1) = (2 : ℝ) • 1) ∧\n  ((Finset.univ.filter fun e => vdot (vsum tetraAxes e) (vsum tetraAxes e) = 1 / 5).card = 24) ∧\n  ((Finset.univ.filter fun e => vdot (vsum tetraAxes e) (vsum tetraAxes e) = 3 / 5).card = 16) ∧\n  ((Finset.univ.filter fun e => vdot (vsum tetraAxes e) (vsum tetraAxes e) = 1).card = 24) ∧\n  biggest tetraAxes = 1 ∧ lengthSum tetraAxes = 6 / Real.sqrt 10",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$1/5$ for 24 sign vectors, $3/5$ for 16 and $1$ for 24",
+      "id": "claim-2",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  (∀ i, vlen (tetraAxes i) = 1 / Real.sqrt 10) ∧\n  (let u := fun i : Fin 6 => Real.sqrt 10 • tetraAxes i\n   frame u (fun _ => 1) = (2 : ℝ) • 1) ∧\n  ((Finset.univ.filter fun e => vdot (vsum tetraAxes e) (vsum tetraAxes e) = 1 / 5).card = 24) ∧\n  ((Finset.univ.filter fun e => vdot (vsum tetraAxes e) (vsum tetraAxes e) = 3 / 5).card = 16) ∧\n  ((Finset.univ.filter fun e => vdot (vsum tetraAxes e) (vsum tetraAxes e) = 1).card = 24) ∧\n  biggest tetraAxes = 1 ∧ lengthSum tetraAxes = 6 / Real.sqrt 10",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-d15e37159ecf9979a4290fe7d0383bee44987823",
+  "reading": {
+    "en": {
+      "contribution": "This is the explicit equality witness for the upper bound, including the entire distribution of its squared signed-sum norms.",
+      "credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one.",
+      "motivation": "Exact signed-sum norms for the tetrahedron edge axes",
+      "statement": "The six displayed vectors have length $1/\\sqrt{10}$ and unit directions with frame operator $2I_3$. The squared signed-sum norms are $1/5$, $3/5$, and $1$ for respectively $24$, $16$, and $24$ sign vectors, and the tuple has $M=1$ and $L=6/\\sqrt{10}$.",
+      "title": "Exact signed-sum norms for the tetrahedron edge axes"
+    },
+    "zh": {
+      "contribution": "对全部符号模式做精确计数，并验证正四面体边方向达到上界。",
+      "credit": "Ion Nechita 与 Monique Laurent，2026 年 12 月关于最不相容二元量子比特测量的预印本，arXiv 第一版。",
+      "motivation": "正四面体边方向的带符号和精确计数",
+      "statement": "所列六个向量的长度均为 $1/\\sqrt{10}$，单位方向的框架算子为 $2I_3$。平方带符号和取 $1/5$、$3/5$、$1$ 的符号向量个数分别为 $24$、$16$、$24$，且 $M=1$、$L=6/\\sqrt{10}$。",
+      "title": "正四面体边方向的带符号和精确计数"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-143117-4AD3-TetrahedronAxesExactSignedSumCounts",
+  "review_scope": {
+    "boundary_cases": "All sixty-four sign patterns are counted, including opposite signs separately.",
+    "correspondence": {
+      "conclusion": "The six displayed vectors have length $1/\\sqrt{10}$ and unit directions with frame operator $2I_3$. The squared signed-sum norms are $1/5$, $3/5$, and $1$ for respectively $24$, $16$, and $24$ sign vectors, and the tuple has $M=1$ and $L=6/\\sqrt{10}$.",
+      "correspondence": "This is the explicit equality witness for the upper bound, including the entire distribution of its squared signed-sum norms.",
+      "definitions": "Take the six vectors $x_i$ from equation (5.11). These are $(1,\\pm1,0)$, $(1,0,\\pm1)$ and $(0,1,\\pm1)$ divided by $\\sqrt{20}$.",
+      "hypotheses": "Take the six vectors $x_i$ from equation (5.11). These are $(1,\\pm1,0)$, $(1,0,\\pm1)$ and $(0,1,\\pm1)$ divided by $\\sqrt{20}$.",
+      "reviewer": "site-review-KI65zXix0jhIXFfxlnCJ31gz5UD_XEbNbO01v_gwKmo",
+      "scope": "Section 5, Proposition 5.4, equation 5.11 and signed-sum counts, page 18",
+      "source_statement": "The six displayed vectors have length $1/\\sqrt{10}$ and unit directions with frame operator $2I_3$. The squared signed-sum norms are $1/5$, $3/5$, and $1$ for respectively $24$, $16$, and $24$ sign vectors, and the tuple has $M=1$ and $L=6/\\sqrt{10}$."
+    },
+    "dependencies": "Direct substitution in the six vectors and counting signs.",
+    "domains": "Take the six vectors $x_i$ from equation (5.11). These are $(1,\\pm1,0)$, $(1,0,\\pm1)$ and $(0,1,\\pm1)$ divided by $\\sqrt{20}$.",
+    "nonvacuity": "All sixty-four sign patterns are counted, including opposite signs separately.",
+    "preparer": "site-publication-d15e37159ecf9979a4290fe7d0383bee44987823",
+    "reviewer": "site-review-KI65zXix0jhIXFfxlnCJ31gz5UD_XEbNbO01v_gwKmo",
+    "source_sha256": "1592d05c36c625c775f4d715d62186d8f172a54e5e012d7eede10f3603d907b9",
+    "target_digest": "e1fbca20cb7f7a6e670e158f6c1e55ea70ac669081c0bce3ffbab9c811e8d2d1"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Ion Nechita",
+      "Monique Laurent"
+    ],
+    "locator": "Section 5, Proposition 5.4, equation 5.11 and signed-sum counts, page 18",
+    "path": "README.md",
+    "prior_credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one.",
+    "revision": "d15e37159ecf9979a4290fe7d0383bee44987823",
+    "sha256": "1592d05c36c625c775f4d715d62186d8f172a54e5e012d7eede10f3603d907b9"
+  },
+  "source_digest": "1592d05c36c625c775f4d715d62186d8f172a54e5e012d7eede10f3603d907b9",
+  "sources": {
+    "README.md": {
+      "sha256": "1592d05c36c625c775f4d715d62186d8f172a54e5e012d7eede10f3603d907b9"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef vdot (u v : Fin 3 → ℝ) : ℝ := ∑ k, u k * v k\nnoncomputable def vlen (u : Fin 3 → ℝ) : ℝ := Real.sqrt (vdot u u)\ndef sgn (b : Bool) : ℝ := if b then 1 else -1\ndef vsum {g : ℕ} (x : Fin g → Fin 3 → ℝ) (e : Fin g → Bool) : Fin 3 → ℝ :=\n  fun k => ∑ i, sgn (e i) * x i k\nnoncomputable def biggest {g : ℕ} (x : Fin g → Fin 3 → ℝ) : ℝ :=\n  Finset.univ.sup' ⟨fun _ => false, Finset.mem_univ _⟩ (fun e => vlen (vsum x e))\nnoncomputable def lengthSum {g : ℕ} (x : Fin g → Fin 3 → ℝ) : ℝ :=\n  ∑ i, vlen (x i)\ndef quadSum {g : ℕ} (x : Fin g → Fin 3 → ℝ) : ℝ :=\n  ∑ i, vdot (x i) (x i)\ndef frame {g : ℕ} (v : Fin g → Fin 3 → ℝ) (ell : Fin g → ℝ) :\n    Matrix (Fin 3) (Fin 3) ℝ :=\n  fun k l => ∑ i, ell i * v i k * v i l\ndef cut {g : ℕ} (C : Matrix (Fin g) (Fin g) ℝ) : Prop :=\n  ∃ w : (Fin g → Bool) → ℝ, (∀ s, 0 ≤ w s) ∧ (∑ s, w s) = 1 ∧\n    ∀ i j, C i j = ∑ s, w s * sgn (s i) * sgn (s j)\ndef corr {g r : ℕ} (v : Fin g → Fin r → ℝ) : Matrix (Fin g) (Fin g) ℝ :=\n  fun i j => ∑ k, v i k * v j k\nnoncomputable def tetraAxes : Fin 6 → Fin 3 → ℝ :=\n  fun i => (1 / Real.sqrt 20) •\n    (![![1, 1, 0], ![1, -1, 0], ![1, 0, 1], ![1, 0, -1],\n      ![0, 1, 1], ![0, 1, -1]] i : Fin 3 → ℝ)\n\ndef wishpool_target_prop : Prop :=\n  (∀ i, vlen (tetraAxes i) = 1 / Real.sqrt 10) ∧\n  (let u := fun i : Fin 6 => Real.sqrt 10 • tetraAxes i\n   frame u (fun _ => 1) = (2 : ℝ) • 1) ∧\n  ((Finset.univ.filter fun e => vdot (vsum tetraAxes e) (vsum tetraAxes e) = 1 / 5).card = 24) ∧\n  ((Finset.univ.filter fun e => vdot (vsum tetraAxes e) (vsum tetraAxes e) = 3 / 5).card = 16) ∧\n  ((Finset.univ.filter fun e => vdot (vsum tetraAxes e) (vsum tetraAxes e) = 1).card = 24) ∧\n  biggest tetraAxes = 1 ∧ lengthSum tetraAxes = 6 / Real.sqrt 10\n",
+    "state": "preparing",
+    "target_digest": "e1fbca20cb7f7a6e670e158f6c1e55ea70ac669081c0bce3ffbab9c811e8d2d1"
+  },
+  "target_id": "proposition"
+}

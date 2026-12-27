@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "All six coordinate vectors are nonzero. The count sum 24+16+24=64 includes both signs of every sum. The frame of the unit directions is 2I; the frame of the scaled x vectors would be I/5 and is not confused with it.",
+      "clause": "claim-1",
+      "conclusion": "It includes common lengths, the unit tight frame, all three cardinalities, maximum signed length one and total length six divided by sqrt(10).",
+      "definitions": "tetraAxes lists the source six integer edge directions, each divided by sqrt(20). Multiplication by sqrt(10) gives the unit directions, equivalently the integer vectors divided by sqrt(2).",
+      "dependencies": "Full fixed configuration certificate: finite-dimensional real inner products, finite sign maxima and finite convex combinations are interpreted as defined in the source. All coordinates, sums and counts are finite and exact. The squared norms reduce to integer counts divided by20, with positive square roots fixing the lengths.",
+      "hypotheses": "No unknown geometric input is selected. The coordinate list and its scale are fixed before every length, frame and signed-sum count is computed.",
+      "nonvacuity": "Direct enumeration gives raw integer signed-sum squares 4,12,20 with counts24,16,24. Dividing by20 yields the asserted rational values; the raw outer-product sum is4I and hence the unit frame is2I.",
+      "quantifiers": "The full conjunction concerns the one specified six-vector tuple, every individual vector, and all sign assignments; it retains the scale used in equation5.11.",
+      "scope_and_credit": "Proposition5.4 and equation5.11 on PDF page18 give this complete equality certificate. The independent enumeration verifies their data rather than introducing a new numerical conjecture or an extra problem for each sample value.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All six coordinate vectors are nonzero. The count sum 24+16+24=64 includes both signs of every sum. The frame of the unit directions is 2I; the frame of the scaled x vectors would be I/5 and is not confused with it.",
+      "clause": "claim-2",
+      "conclusion": "The rational squared values one fifth, three fifths and one have respectively24,16,24 inputs. The values are disjoint and the counts total64, so no uncounted value remains.",
+      "definitions": "tetraAxes lists the source six integer edge directions, each divided by sqrt(20). Multiplication by sqrt(10) gives the unit directions, equivalently the integer vectors divided by sqrt(2).",
+      "dependencies": "Complete signed-sum histogram: finite-dimensional real inner products, finite sign maxima and finite convex combinations are interpreted as defined in the source. All coordinates, sums and counts are finite and exact. The squared norms reduce to integer counts divided by20, with positive square roots fixing the lengths.",
+      "hypotheses": "No unknown geometric input is selected. The coordinate list and its scale are fixed before every length, frame and signed-sum count is computed.",
+      "nonvacuity": "Direct enumeration gives raw integer signed-sum squares 4,12,20 with counts24,16,24. Dividing by20 yields the asserted rational values; the raw outer-product sum is4I and hence the unit frame is2I.",
+      "quantifiers": "Each of all64 sign functions occurs exactly once in the Finset.univ counts, with both a sign function and its negation retained.",
+      "scope_and_credit": "Proposition5.4 and equation5.11 on PDF page18 give this complete equality certificate. The independent enumeration verifies their data rather than introducing a new numerical conjecture or an extra problem for each sample value.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "3877e5bf11de1e1fddf1cc70b74ee20f819282f356698f050a0a169d09127303",
+  "repository": "lean4human/L4H-20261227-143117-4AD3-TetrahedronAxesExactSignedSumCounts",
+  "reviewer_operation": "site-review-KI65zXix0jhIXFfxlnCJ31gz5UD_XEbNbO01v_gwKmo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The entire fixed configuration certificate is present: each individual length, the unit tight-frame identity, all three exact signed-sum counts, the signed-sum maximum and the optimal length sum. Exact raw integer enumeration checks the scale and all sign inputs independently of the formula being asserted. No count or extreme is extrapolated from a sample.",
+  "source_digest": "1592d05c36c625c775f4d715d62186d8f172a54e5e012d7eede10f3603d907b9",
+  "target_id": "proposition"
+}
